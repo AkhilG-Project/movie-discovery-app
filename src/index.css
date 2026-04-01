@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-matrix: #00ff41;
+  --color-dark: #020617;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+}
+
+body {
+  /* Set the default font to mono and the background to our dark matrix color */
+  @apply bg-dark text-gray-100 overflow-x-hidden selection:bg-matrix/30 selection:text-matrix font-mono;
+}
+
+/* Custom Scrollbar to match the Matrix theme */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #020617; }
+::-webkit-scrollbar-thumb { background: #00ff41; border-radius: 10px; }
+
+.matrix-glow { 
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.6); 
+}
+
+/* Smooth fading for the modal overlay */
+.backdrop-blur-sm {
+  backdrop-filter: blur(8px);
+}

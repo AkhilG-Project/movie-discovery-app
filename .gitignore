@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env.local
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
